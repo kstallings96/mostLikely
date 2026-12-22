@@ -68,6 +68,33 @@ animal that barks is called a" → dog 1%. A 70% goal was nearly impossible
 for kids' sentences; "half" is reachable once kids think about what usually
 comes before "dog", which is the lesson.
 
+## `/demo`: Next Word, the teacher demo
+
+A ~10-minute, teacher-run demo for the projector (VisionCoders insert,
+Session 2, after Snack Assistant and before bugHunters). No login, no logging,
+and no model download: it shows how AI writes prose, then code.
+
+| Step | What the class sees |
+|---|---|
+| Start | Snack Assistant picked 1 of 6; a chatbot picks 1 of 100,000+, again and again |
+| One word | "Every day I walk my ___": guess, then 10 spins into the graph |
+| A story | The same start written two or three different ways, one piece at a time |
+| Code | The same spinner fills in `fill("___")`; each answer draws a monster. "A monster" → red 61%; "a purple monster" → purple 97%; "a slimy swamp monster" → still red 50% |
+| Check it | "The player only gets one life" → the AI writes 3 lives 55% of the time, 1 life 7% |
+| So… | It picks what's common; check it even when you did say |
+
+→ and ← change steps, and **N** shows the teacher notes. All wording is in
+`config/demo/script.ts`.
+
+**Where the numbers come from.** GPT-2 is poor at code, so the demo uses
+Qwen2.5-Coder-0.5B-Instruct (Apache 2.0) for both prose and code.
+`npm run build-demo -- choices` and `-- stories` save its real chances and
+stories to `config/demo/` (first run downloads ~1.3 GB). The page then spins at
+random from those chances. The leftover slice shows real answers sampled from
+the model. The stories are unedited but hand-picked (`-- candidates` prints
+others). The chances depend on the exact wording, so rebuild after any edit to
+a request or code.
+
 ## Config files (edit these, not the code)
 
 - **`config/game.ts`**: target words, plural merges, thresholds, spins per

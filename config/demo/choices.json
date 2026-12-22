@@ -1,0 +1,244 @@
+{
+ "walk": {
+  "values": [
+   {
+    "value": "dog",
+    "p": 0.67073
+   },
+   {
+    "value": "bike",
+    "p": 0.07119
+   }
+  ],
+  "others": [
+   "bicycle",
+   "leg",
+   "laptop",
+   "cat",
+   "shower",
+   "rabbit",
+   "morning",
+   "walks",
+   "car",
+   "bicycle",
+   "own",
+   "family",
+   "own",
+   "two-legged",
+   "pet",
+   "friend",
+   "body",
+   "anja",
+   "two",
+   "bicycle",
+   "car",
+   "own",
+   "car",
+   "favorite"
+  ]
+ },
+ "plain": {
+  "values": [
+   {
+    "value": "red",
+    "p": 0.60607
+   },
+   {
+    "value": "yellow",
+    "p": 0.09436
+   },
+   {
+    "value": "blue",
+    "p": 0.06658
+   },
+   {
+    "value": "green",
+    "p": 0.05194
+   },
+   {
+    "value": "white",
+    "p": 0.04437
+   },
+   {
+    "value": "black",
+    "p": 0.03795
+   },
+   {
+    "value": "orange",
+    "p": 0.02533
+   }
+  ],
+  "others": [
+   "purple",
+   "lightblue",
+   "brown",
+   "brown",
+   "brown",
+   "gray",
+   "brown",
+   "pink",
+   "brown",
+   "purple",
+   "gold",
+   "purple",
+   "lightblue",
+   "pink",
+   "lightblue",
+   "purple",
+   "random",
+   "gold",
+   "purple",
+   "lightgray",
+   "brown",
+   "whitesmoke",
+   "gold",
+   "brown"
+  ]
+ },
+ "purple": {
+  "values": [
+   {
+    "value": "purple",
+    "p": 0.97266
+   }
+  ],
+  "others": [
+   "red",
+   "blue",
+   "light purple",
+   "red",
+   "blue",
+   "red",
+   "red",
+   "blue",
+   "blue",
+   "yellow",
+   "red",
+   "blue",
+   "yellow",
+   "green",
+   "purple-color",
+   "red",
+   "green",
+   "yellow",
+   "red",
+   "red",
+   "red",
+   "blue",
+   "yellow",
+   "yellow"
+  ]
+ },
+ "swamp": {
+  "values": [
+   {
+    "value": "red",
+    "p": 0.50154
+   },
+   {
+    "value": "yellow",
+    "p": 0.1019
+   },
+   {
+    "value": "blue",
+    "p": 0.08103
+   },
+   {
+    "value": "white",
+    "p": 0.06085
+   },
+   {
+    "value": "green",
+    "p": 0.05268
+   },
+   {
+    "value": "orange",
+    "p": 0.04293
+   },
+   {
+    "value": "black",
+    "p": 0.03628
+   }
+  ],
+  "others": [
+   "aliceblue",
+   "brown",
+   "brown",
+   "brown",
+   "whisper",
+   "lime",
+   "pink",
+   "purple",
+   "frozen",
+   "brown",
+   "skyblue",
+   "gray",
+   "purple",
+   "gray",
+   "purple",
+   "purple",
+   "gray",
+   "aqua",
+   "darkgrey",
+   "hotpink",
+   "darkgreen",
+   "purple",
+   "darkgreen",
+   "brown"
+  ]
+ },
+ "one-life": {
+  "values": [
+   {
+    "value": "3",
+    "p": 0.5503
+   },
+   {
+    "value": "5",
+    "p": 0.24025
+   },
+   {
+    "value": "1",
+    "p": 0.07281
+   },
+   {
+    "value": "10",
+    "p": 0.04265
+   },
+   {
+    "value": "4",
+    "p": 0.02599
+   },
+   {
+    "value": "6",
+    "p": 0.01522
+   }
+  ],
+  "others": [
+   "0",
+   "playerdata.lives",
+   "life",
+   "2",
+   "9",
+   "2",
+   "score",
+   "0",
+   "2",
+   "0",
+   "document.queryselector",
+   "8",
+   "2",
+   "2",
+   "7",
+   "11",
+   "0",
+   "9",
+   "2",
+   "9",
+   "8",
+   "2",
+   "20",
+   "2"
+  ]
+ }
+}

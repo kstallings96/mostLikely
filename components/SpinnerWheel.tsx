@@ -16,6 +16,8 @@ export default function SpinnerWheel({
   ms = 0,
   labels = true,
   spinning = false,
+  colorOf,
+  labelOf = sliceLabel,
   className = "",
 }: {
   bars: MergedEntry[];
@@ -24,6 +26,10 @@ export default function SpinnerWheel({
   labels?: boolean;
   /** Free-spin animation (for the small wheel while results come in). */
   spinning?: boolean;
+  /** Override a slice's color (e.g. draw the slice "red" in red). */
+  colorOf?: (key: string) => string | undefined;
+  /** Override a slice's label. */
+  labelOf?: (key: string) => string;
   className?: string;
 }) {
   const slices = slicesFor(bars);
@@ -50,7 +56,7 @@ export default function SpinnerWheel({
             <path
               key={s.key}
               d={arcPath(s.start, s.end)}
-              fill={s.key === OTHER_WORDS_KEY ? "url(#rainbow)" : colorFor(s.key, bars)}
+              fill={s.key === OTHER_WORDS_KEY ? "url(#rainbow)" : (colorOf?.(s.key) ?? colorFor(s.key, bars))}
               stroke="#fff"
               strokeWidth="0.6"
             />
@@ -77,7 +83,7 @@ export default function SpinnerWheel({
                     // Counter-rotate so the label lands upright wherever the wheel stops.
                     transform={`rotate(${-rotation} ${x} ${y})`}
                   >
-                    {sliceLabel(s.key)} {pct(s.p)}
+                    {labelOf(s.key)} {pct(s.p)}
                   </text>
                 );
               })}
