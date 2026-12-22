@@ -32,7 +32,7 @@ export default function StartScreen({
         }}
       >
         <div className="flex gap-3">
-          <label className="flex flex-1 flex-col gap-1 text-left text-xl font-bold">
+          <label className="flex min-w-0 flex-1 flex-col gap-1 text-left text-xl font-bold">
             First name
             <input
               id="first-name"
@@ -40,10 +40,10 @@ export default function StartScreen({
               autoComplete="off"
               value={first}
               onChange={(e) => setFirst(sanitizeFirstName(e.target.value))}
-              className="rounded-2xl border-4 border-line bg-card px-5 py-4 text-3xl font-normal outline-none focus:border-brand"
+              className="w-full rounded-2xl border-4 border-line bg-card px-5 py-4 text-3xl font-normal outline-none focus:border-brand"
             />
           </label>
-          <label className="flex w-36 flex-col gap-1 text-left text-xl font-bold">
+          <label className="flex w-36 shrink-0 flex-col gap-1 text-left text-xl font-bold">
             Last initial
             <input
               id="last-initial"
@@ -51,7 +51,7 @@ export default function StartScreen({
               value={initial}
               maxLength={1}
               onChange={(e) => setInitial(sanitizeInitial(e.target.value))}
-              className="rounded-2xl border-4 border-line bg-card px-5 py-4 text-center text-3xl font-normal outline-none focus:border-brand"
+              className="w-full rounded-2xl border-4 border-line bg-card px-5 py-4 text-center text-3xl font-normal outline-none focus:border-brand"
             />
           </label>
         </div>
